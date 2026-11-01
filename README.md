@@ -69,6 +69,20 @@ material is not yet available in this handbook.
 
 ## Development
 
+Export all English course Markdown into a single file for use as an AI source:
+
+```sh
+sh scripts/export-ai-source.sh
+# Optional destination (its parent directory must already exist):
+sh scripts/export-ai-source.sh /tmp/course-source.md
+```
+
+The default output is `fullstackopen-en.md` (ignored by Git). The script works
+from any working directory and requires only standard Unix tools. It preserves
+source paths, frontmatter, code and HTML, includes both original and SQLite
+lessons, and orders chapters by part. Images and linked resources are not
+embedded; pages stored in JSON are not included.
+
 Use Node.js 22 for local development and production builds.
 
 Install the dependencies and start the site:
