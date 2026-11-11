@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useContext, useEffect, useState } from 'react';
 import PropTypes from 'prop-types';
 import { useTranslation } from 'react-i18next';
 import { navigate } from 'gatsby';
@@ -10,11 +10,11 @@ import { NavigationItem } from './Item';
 import SearchLink from './SearchLink';
 import ThemeSwitcher from './ThemeSwitcher';
 import { getSectionCopy } from '../../courseConfig';
-import { useCourse } from '../CourseTrack';
+import { useCourse, CourseLocationContext, PageTranslationsContext } from '../CourseTrack';
 import { coursePath } from '../../courseTracks';
 
 const getTranslationPath = (path, language) => {
-  return language === 'fi' ? path : `/${language}${path}`;
+  return language === 'fi' ? (path.startsWith('/#') || path === '/' ? `/fi${path}` : path) : `/${language}${path}`;
 };
 
 export const getNavigation = (language, t) => {
@@ -55,6 +55,15 @@ const Navigation = (props) => {
   const { t, i18n } = useTranslation();
   const course = useCourse();
   const [navigationOpen, setNavigationOpen] = useState(false);
+  const path = useContext(CourseLocationContext);
+  const translations = useContext(PageTranslationsContext);
+
+  useEffect(() => () => handleCloseMenu(), []);
+
+  const closeMenu = () => {
+    setNavigationOpen(false);
+    handleCloseMenu();
+  };
 
   const { className = '' } = props;
   const lang = i18n.language;
@@ -62,7 +71,14 @@ const Navigation = (props) => {
   const showSearchLink = searchIsEnabledForLang(lang);
 
   const onLanguageChange = (newLang) => {
-    navigate(coursePath(getTranslationPath('/', newLang), course));
+    const barePath = path.replace(/^\/mongodb(?=\/|$)/, '') || '/';
+    const isSearch = /^\/(?:en|es|fr|it|ptbr|zh)\/search\/?$/.test(barePath) || /^\/search\/?$/.test(barePath);
+    const target = translations
+      ? translations[newLang] || translations.en || getTranslationPath('/', newLang)
+      : getTranslationPath(isSearch ? '/search' : '/', newLang);
+    const suffix = typeof window === 'undefined' ? '' : isSearch ? window.location.search : !translations ? window.location.hash : '';
+    closeMenu();
+    navigate(coursePath(target, course) + suffix);
   };
 
   return (
@@ -81,7 +97,7 @@ const Navigation = (props) => {
       <nav>
         <ul className="navigation">
           {navigation.map((i) => (
-            <NavigationItem key={i.path} {...i} onClick={handleCloseMenu} />
+            <NavigationItem key={i.path} {...i} onClick={closeMenu} />
           ))}
 
           <div className="navigation__icon-buttons">

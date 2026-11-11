@@ -11,7 +11,7 @@
   transition: all 0.2s ease-in-out;
 
   &--small {
-    pointer-events: none;
+    background: var(--color-background);
   }
 }
 

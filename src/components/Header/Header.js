@@ -40,16 +40,12 @@ class Header extends Component {
     const { headerClass } = this.state;
     const { lang } = this.props;
 
-    const isSmallHeader = headerClass === 'header--small';
 
     return (
       <header
         ref={this.header}
         className={`header ${headerClass}`}
-        style={{
-          backgroundColor:
-            headerClass !== '' ? 'transparent' : 'var(--color-background)',
-        }}
+        style={{ backgroundColor: 'var(--color-background)' }}
       >
         <div
           className="container"
@@ -73,7 +69,7 @@ class Header extends Component {
               </TripleBorder>
             )}
           </Link>
-          {!isSmallHeader && <Navigation lang={lang} />}
+          <Navigation lang={lang} />
         </div>
       </header>
     );

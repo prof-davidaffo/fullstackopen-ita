@@ -5,6 +5,7 @@ import { navigate, withPrefix } from 'gatsby';
 import {
   CourseContext,
   CourseLocationContext,
+  PageTranslationsContext,
 } from './src/components/CourseTrack';
 import { coursePath } from './src/courseTracks';
 
@@ -71,7 +72,9 @@ const wrapPageElement = ({ element, props }) => {
       course={pageContext.course || 'sqlite'}
       location={props.location}
     >
-      <LanguageWrapper language={language}>{element}</LanguageWrapper>
+      <PageTranslationsContext.Provider value={pageContext.translations || null}>
+        <LanguageWrapper language={language}>{element}</LanguageWrapper>
+      </PageTranslationsContext.Provider>
     </TrackWrapper>
   );
 };

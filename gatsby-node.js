@@ -27,7 +27,7 @@ exports.onCreateWebpackConfig = ({ actions, getConfig }) => {
 };
 
 const legacyPagePattern = /\/(about|faq|companies|challenge)(\.[a-z]+)?\/?$/;
-const translatedPagePattern = /^\/(.+)\.(en|es|fr|it|ptbr|zh)\/?$/;
+const translatedPagePattern = /^\/(.+)\.(en|es|fi|fr|it|ptbr|zh)\/?$/;
 
 exports.onCreatePage = ({ page, actions }) => {
   if (page.context.course === 'mongodb') return;
@@ -61,13 +61,13 @@ exports.onCreatePage = ({ page, actions }) => {
     actions.deletePage(page);
     actions.createPage({
       ...page,
-      context: { ...page.context, langKey: 'en' },
+      context: { ...page.context, langKey: page.path === '/search/' || page.path === '/search' ? 'fi' : 'en' },
     });
     if (!page.path.includes('404')) {
       actions.createPage({
         ...page,
         path: coursePath(page.path, 'mongodb'),
-        context: { ...page.context, langKey: 'en', course: 'mongodb' },
+        context: { ...page.context, langKey: page.path === '/search/' || page.path === '/search' ? 'fi' : 'en', course: 'mongodb' },
       });
     }
     return;
@@ -116,6 +116,19 @@ exports.createPages = ({ actions, graphql }) => {
     const variants = nodes.filter(
       (node) => node.frontmatter.course === 'sqlite'
     );
+    const translationsFor = (part, letter, course) => {
+      const translations = {};
+      for (const node of nodes) {
+        const f = node.frontmatter;
+        if (String(f.part) !== String(part) || (f.letter || '') !== (letter || '')) continue;
+        if (f.course && !(course === 'sqlite' && part === 5 && letter === 'f')) continue;
+        const title = letter && getCourseNavigation(f.lang, part, course)[letter];
+        if (letter && !title) continue;
+        const base = f.lang === 'fi' ? `/osa${part}` : `/${f.lang}/part${part}`;
+        translations[f.lang] = letter ? `${base}/${snakeCase(title)}` : base;
+      }
+      return translations;
+    };
     nodes
       .filter((node) => !node.frontmatter.course)
       .forEach((node) => {
@@ -140,7 +153,7 @@ exports.createPages = ({ actions, graphql }) => {
           createPage({
             ...page,
             path: coursePath(page.path, 'mongodb'),
-            context: { ...page.context, course: 'mongodb' },
+            context: { ...page.context, course: 'mongodb', translations: translationsFor(part, frontmatter.letter, 'mongodb') },
           });
           const variant =
             variants.find(
@@ -160,6 +173,7 @@ exports.createPages = ({ actions, graphql }) => {
             context: {
               ...page.context,
               course: 'sqlite',
+              translations: translationsFor(part, frontmatter.letter, 'sqlite'),
               contentId: variant?.id || node.id,
             },
           });
@@ -190,7 +204,7 @@ exports.createPages = ({ actions, graphql }) => {
           createPage({
             ...page,
             path: coursePath(page.path, 'mongodb'),
-            context: { ...page.context, course: 'mongodb' },
+            context: { ...page.context, course: 'mongodb', translations: translationsFor(part, frontmatter.letter, 'mongodb') },
           });
           const variant =
             variants.find(
@@ -210,6 +224,7 @@ exports.createPages = ({ actions, graphql }) => {
             context: {
               ...page.context,
               course: 'sqlite',
+              translations: translationsFor(part, frontmatter.letter, 'sqlite'),
               contentId: variant?.id || node.id,
             },
           });
@@ -222,7 +237,7 @@ exports.createPages = ({ actions, graphql }) => {
       createPage({
         path: `/${lang}/part5/${snakeCase(getCourseNavigation(lang, 5, 'sqlite').f)}`,
         component: contentTemplate,
-        context: { contentId: node.id, part, letter, lang, course: 'sqlite' },
+        context: { contentId: node.id, part, letter, lang, course: 'sqlite', translations: translationsFor(part, letter, 'sqlite') },
       });
     }
   });

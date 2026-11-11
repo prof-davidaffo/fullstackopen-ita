@@ -4,6 +4,7 @@ import { coursePath } from '../courseTracks';
 
 export const CourseContext = createContext('sqlite');
 export const CourseLocationContext = createContext('/');
+export const PageTranslationsContext = createContext(null);
 export const useCourse = () => useContext(CourseContext);
 
 export const Link = ({ to, ...props }) => {
