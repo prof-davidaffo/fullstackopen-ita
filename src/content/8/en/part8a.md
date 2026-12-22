@@ -987,7 +987,7 @@ In some cases, it might be beneficial to name the queries. This is the case espe
 ### Exercises 8.1.-8.7
 
 Through the exercises, we will implement a GraphQL backend for a small library.
-Start with [this file](https://github.com/fullstack-hy2020/misc/blob/master/library-backend.js). Remember to *npm init* and to install dependencies!
+Start with the [library data](/static/risorse/library-backend.js), then create the GraphQL schema and server using the examples in this chapter. Remember to run *npm init* and install the dependencies.
 
 #### 8.1: The number of books and authors
 

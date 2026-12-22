@@ -228,7 +228,7 @@ According to the [documentation](https://reactrouter.com/en/main/router-componen
 
 <i>BrowserRouter</i> uses the [HTML5 History API](https://css-tricks.com/using-the-html5-history-api/) to allow the URL in the browser's address bar to be used for internal "routing" within a React application, meaning that even if the URL in the address bar changes, the page content is manipulated solely via JavaScript, and the browser does not load new content from the server. However, the browser’s behavior regarding the back and forward functions and bookmarking is intuitive—it works just like on traditional websites.
 
-The current code for the application is available in its entirety on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-10), in the branch <i>part5-10</i>.
+Download the [notes frontend, part 5, version 10](/static/risorse/note-parte5/part5-10.zip) and follow its README.
 
 ### Parameterized route
 
@@ -583,7 +583,7 @@ const Note = ({ note, toggleImportanceOf, deleteNote }) => {
 
 The app has one more annoying feature: the login logic is still all on the page that lists the notes. However, we’ll leave the functionality in this somewhat incomplete state for now.
 
-The current code for the app is available in its entirety on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-11), in the <i>part5-11</i> branch.
+Download the [notes frontend, part 5, version 11](/static/risorse/note-parte5/part5-11.zip) and follow its README.
 
 </div>
 
@@ -949,7 +949,7 @@ We're finally satisfied:
 
 ![](../../images/5/u17.png)
 
-The current code for the app is available in its entirety on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-12), in the <i>part5-12</i> branch.
+Download the [notes frontend, part 5, version 12](/static/risorse/note-parte5/part5-12.zip) and follow its README.
 
 
 ### Styled Components

@@ -819,7 +819,7 @@ Let's add the directory <i>coverage/</i> to the <i>.gitignore</i> file to exclud
 coverage/
 ```
 
-You can find the code for our current application in its entirety in the <i>part5-8</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-8).
+Download the [notes frontend, part 5, version 8](/static/risorse/note-parte5/part5-8.zip) and follow its README.
 
 </div>
 

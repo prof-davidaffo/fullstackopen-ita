@@ -580,7 +580,7 @@ Una richiesta POST a <i>/api/testing/reset</i> ora svuota il database. Avvia il 
   npm run start:test
 ```
 
-Il backend modificato è disponibile su [GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part5-1), nel branch <i>part5-1</i>.
+Scarica il [backend delle note, parte 5, versione 1](/static/risorse/note-backend/part5-1.zip). Il file README descrive configurazione e avvio.
 
 Modifichiamo il _beforeEach_ affinché svuoti il database prima di ogni test.
 
@@ -650,7 +650,7 @@ Il test trova il pulsante <i>make not important</i> e lo preme. Poiché il datab
 
 La seconda istruzione controlla che il testo sia diventato <i>make important</i>.
 
-Il codice dei test è disponibile su [GitHub](https://github.com/fullstack-hy2020/notes-e2e/tree/part5-1), nel branch <i>part5-1</i>.
+Scarica il [progetto di test, versione 1](/static/risorse/note-e2e/part5-1.zip). Il file README spiega come avviare frontend, backend di test e Playwright.
 
 ### Testare un login fallito
 
@@ -986,7 +986,7 @@ await page.goto('/')
 await request.post('/api/testing/reset')
 ```
 
-Il codice aggiornato è disponibile su [GitHub](https://github.com/fullstack-hy2020/notes-e2e/tree/part5-2), nel branch <i>part5-2</i>.
+Scarica il [progetto di test, versione 2](/static/risorse/note-e2e/part5-2.zip).
 
 ### Tornare al test sulla modifica dell'importanza
 
@@ -1239,9 +1239,9 @@ Per comprendere meglio lo strumento consulta la [documentazione](https://playwri
 
 La documentazione delle [API](https://playwright.dev/docs/api/class-playwright) contiene i dettagli. Sono particolarmente utili le classi [Page](https://playwright.dev/docs/api/class-page), che rappresenta una pagina del browser, e [Locator](https://playwright.dev/docs/api/class-locator), che rappresenta una ricerca di elementi.
 
-La versione finale dei test è su [GitHub](https://github.com/fullstack-hy2020/notes-e2e/tree/part5-3), nel branch <i>part5-3</i>.
+Scarica il [progetto di test, versione 3](/static/risorse/note-e2e/part5-3.zip).
 
-Il frontend aggiornato è su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-9), nel branch <i>part5-9</i>.
+Scarica il [progetto Note, versione 9](/static/risorse/note-parte5/part5-9.zip).
 
 </div>
 

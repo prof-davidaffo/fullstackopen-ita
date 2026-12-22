@@ -206,7 +206,7 @@ Il risultato è questo:
 
 ![messaggio che indica la rimozione della nota dal server](../../images/2/26e.png)
 
-Il codice attuale dell'applicazione si trova nel branch <i>part2-7</i> su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-7).
+Scarica il [progetto Note, versione 7](/static/risorse/note-parte2/part2-7.zip).
 
 ### Stili inline
 
@@ -288,7 +288,7 @@ La filosofia di React è quasi opposta. Poiché separare CSS, HTML e JavaScript 
 
 Queste unità strutturali sono i componenti React. Un componente definisce nello stesso luogo l'HTML che struttura il contenuto, le funzioni JavaScript che ne stabiliscono il comportamento e gli stili. L'obiettivo è creare componenti il più possibile indipendenti e riutilizzabili.
 
-Il codice della versione finale dell'applicazione è disponibile nel branch <i>part2-8</i> su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-8).
+Scarica il [progetto Note, versione 8](/static/risorse/note-parte2/part2-8.zip).
 
 </div>
 

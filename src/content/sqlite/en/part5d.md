@@ -584,7 +584,7 @@ After the changes, an HTTP POST request to the <i>/api/testing/reset</i> endpoin
   npm run start:test
 ```
 
-The modified backend code can be found on the [GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part5-1) branch <i>part5-1</i>.
+Download the [notes backend, part 5, version 1](/static/risorse/note-backend/sqlite-part5-1.zip) and follow its README.
 
 Next, we will change the _beforeEach_ block so that it empties the server's database before tests are run.
 
@@ -658,7 +658,7 @@ The first command first searches for the component where there is the text <i>an
 
 The second command ensures that the text of the same button has changed to <i>make important</i>.
 
-The current code for the tests is on [GitHub](https://github.com/fullstack-hy2020/notes-e2e/tree/part5-1), in branch <i>part5-1</i>.
+Download the [end-to-end test project, part 5, version 1](/static/risorse/note-e2e/part5-1.zip) and follow its README.
 
 ### Test for failed login 
 
@@ -992,7 +992,7 @@ await page.goto('/')
 await request.post('/api/testing/reset')
 ```
 
-The current code for the tests is on [GitHub](https://github.com/fullstack-hy2020/notes-e2e/tree/part5-2), branch <i>part5-2</i>.
+Download the [end-to-end test project, part 5, version 2](/static/risorse/note-e2e/part5-2.zip) and follow its README.
 
 ### Note importance change revisited
 
@@ -1240,9 +1240,9 @@ To avoid problem situations and increase understanding, it is definitely worth b
 
 In-depth details can be found in the [API](https://playwright.dev/docs/api/class-playwright) description, particularly useful are the class [Page](https://playwright.dev/docs/api/class-page) corresponding to the browser window of the application under test, and the class [Locator](https://playwright.dev/docs/api/class-locator) corresponding to the elements searched for in the tests.
 
-The final version of the tests is in full on [GitHub](https://github.com/fullstack-hy2020/notes-e2e/tree/part5-3), in branch <i>part5-3</i>.
+Download the [end-to-end test project, part 5, version 3](/static/risorse/note-e2e/part5-3.zip) and follow its README.
 
-The final version of the frontend code is in its entirety on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-9), in branch <i>part5-9</i>.
+Download the [notes frontend, part 5, version 9](/static/risorse/note-parte5/part5-9.zip) and follow its README.
 
 </div>
 

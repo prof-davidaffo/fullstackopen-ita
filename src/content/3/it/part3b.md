@@ -157,7 +157,7 @@ Se soprattutto su Windows WSL il comando seguente rimane bloccato:
 flyctl ping -o personal
 ```
 
-il computer non riesce a collegarsi a Fly.io. Questa [procedura](https://github.com/fullstack-hy2020/misc/blob/master/fly_io_problem.md) descrive una possibile soluzione. Un risultato regolare è simile a:
+verificate la connessione di rete e che eventuali VPN o firewall non blocchino Fly.io. In WSL provate anche lo stesso comando dal sistema host, così da capire se il problema riguarda soltanto l'ambiente WSL. Un risultato regolare è simile a:
 
 ```bash
 $ flyctl ping -o personal
@@ -426,7 +426,7 @@ npm remove cors
 
 L'applicazione completa è ora pubblicata. Separare frontend e backend può essere utile in altre architetture e per realizzare una [pipeline di deployment](https://martinfowler.com/bliki/DeploymentPipeline.html), cioè un processo automatizzato che porta il codice attraverso test e controlli fino alla produzione. L'argomento viene trattato nella [parte 11](/en/part11).
 
-Il backend di riferimento è nel branch <i>part3-3</i> su [GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-3); le modifiche al frontend sono nel branch <i>part3-1</i> del [relativo repository](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part3-1).
+Scarica il [backend delle note, versione 3](/static/risorse/note-backend/part3-3.zip) e il [frontend configurato con il proxy](/static/risorse/note-parte3/part3-1.zip).
 
 </div>
 

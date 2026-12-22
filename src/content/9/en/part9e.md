@@ -215,7 +215,7 @@ In [exercise 9.10](/en/part9/typing_an_express_app#exercises-9-10-9-11) we imple
 Since we now have a page for viewing a patient's information, it would be nice to expand our data a bit.
 Let's add an *Entry* field to our patient data so that a patient's data contains their medical entries, including possible diagnoses.
 
-Let's ditch our old patient seed data from the backend and start using [this expanded format](https://github.com/fullstack-hy2020/misc/blob/master/patients-full.ts).
+Let's ditch our old patient seed data from the backend and start using [this expanded format](/static/risorse/patients-full.ts).
 
 Let us now create a proper *Entry* type based on the data we have.
 

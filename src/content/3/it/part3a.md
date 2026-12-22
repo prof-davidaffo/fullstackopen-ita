@@ -655,7 +655,7 @@ important: body.important || false,
 
 Se _body.important_ esiste ed è [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy), l'espressione restituisce quel valore; altrimenti è _undefined_, quindi [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy), e restituisce false. Più precisamente, anche se la proprietà vale false, il risultato sarà il false a destra dell'operatore.
 
-Il codice completo è nel branch <i>part3-1</i> di [questo repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-1):
+Scarica il [backend delle note, versione 1](/static/risorse/note-backend/part3-1.zip):
 
 ![branch part3-1 su GitHub](../../images/3/21.png)
 
@@ -830,7 +830,7 @@ const unknownEndpoint = (request, response) => {
 app.use(unknownEndpoint)
 ```
 
-Il codice completo si trova nel branch <i>part3-2</i> di [questo repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-2).
+Scarica il [backend delle note, versione 2](/static/risorse/note-backend/part3-2.zip).
 
 </div>
 

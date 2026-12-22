@@ -66,7 +66,7 @@ for (const file of walk(path.join(__dirname, '../public')).filter(
     );
     if (file.includes('/it/part') && href.startsWith(prefix + '/')) {
       const target = href.slice(prefix.length).split(/[?#]/)[0];
-      if (/\/(?:part|osa)\d+/.test(target)) {
+      if (!target.startsWith('/static/') && /\/(?:part|osa)\d+/.test(target)) {
         assert(
           fs.existsSync(
             path.join(__dirname, '../public', target, 'index.html')

@@ -1,0 +1,8 @@
+[
+  { "id": "1", "content": "A small change is easier to understand and test.", "votes": 0 },
+  { "id": "2", "content": "A useful error message helps the next person fix the problem.", "votes": 0 },
+  { "id": "3", "content": "Choose clear names before adding comments.", "votes": 0 },
+  { "id": "4", "content": "Automated tests make refactoring less stressful.", "votes": 0 },
+  { "id": "5", "content": "Make the simplest version work, then improve it.", "votes": 0 },
+  { "id": "6", "content": "A working backup is one that can be restored.", "votes": 0 }
+]

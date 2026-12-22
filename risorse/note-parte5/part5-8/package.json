@@ -1,0 +1,25 @@
+{
+  "name": "note-parte5-8",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src",
+    "test": "vitest run --environment jsdom"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11",
+    "eslint": "^9.0.0",
+    "vitest": "^2.1.9",
+    "jsdom": "^25.0.1",
+    "@testing-library/react": "^16.1.0",
+    "@testing-library/dom": "^10.4.0"
+  }
+}

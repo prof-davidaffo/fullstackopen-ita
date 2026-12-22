@@ -118,7 +118,7 @@ Anche i log sono disponibili dal pannello:
 
 ![log del server su Render](../../images/3/r7.png)
 
-Il codice completo è nel branch <i>part3-6</i> di [questo repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-6).
+Scarica il [backend delle note, parte 3, versione 6](/static/risorse/note-backend/part3-6.zip). Il file README descrive configurazione e avvio.
 
 </div>
 
@@ -450,7 +450,7 @@ Una configurazione errata può rendere imprevedibile l'estensione dell'editor.
 
 Molte aziende applicano standard di codice comuni tramite ESLint. Anziché reinventare ogni configurazione, può essere utile adottarne una esistente, per esempio la [guida di stile JavaScript di Airbnb](https://github.com/airbnb/javascript) e la relativa [configurazione ESLint](https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb).
 
-Il codice completo è nel branch <i>part3-7</i> di [questo repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-7).
+Scarica il [backend delle note, parte 3, versione 7](/static/risorse/note-backend/part3-7.zip). Il file README descrive configurazione e avvio.
 
 </div>
 

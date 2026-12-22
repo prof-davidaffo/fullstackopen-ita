@@ -456,11 +456,7 @@ Il punto iniziale, <i>.</i>, rappresenta la cartella corrente. Il modulo si trov
 
 I moduli hanno molti altri impieghi oltre alla separazione dei componenti in file diversi. Torneremo sull'argomento più avanti.
 
-Il codice attuale dell'applicazione è disponibile su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-1).
-
-Il branch <i>main</i> del repository contiene una versione successiva dell'applicazione. Il codice relativo a questo punto del corso si trova nel branch [part2-1](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-1):
-
-![Selezione del branch su GitHub](../../images/2/2e.png)
+Scarica il [progetto Note, versione 1](/static/risorse/note-parte2/part2-1.zip). Estrai l'archivio e segui le istruzioni nel file README.
 
 Se cloni il progetto, esegui _npm install_ prima di avviarlo con _npm run dev_.
 

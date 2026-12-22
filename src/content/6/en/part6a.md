@@ -693,7 +693,7 @@ The content is retrieved from the form's text field using <i>e.target.note.value
 
 The last line, <i>e.target.reset()</i>, clears the form.
 
-The current code of the application is available in its entirety on [GitHub](https://github.com/fullstack-hy2020/zustand-notes/tree/part6-1), in the branch <i>part6-1</i>.
+Download the [Zustand notes project, version 1](/static/risorse/zustand-notes/part6-1.zip) and follow its README.
 
 ### More components and functionality
 
@@ -795,7 +795,7 @@ The function receives the id of the note to be modified as a parameter. The new 
 { ...note, important: !note.important } 
 ```
 
-The current code of the application is available in its entirety on [GitHub](https://github.com/fullstack-hy2020/zustand-notes/tree/part6-2), in the branch <i>part6-2</i>.
+Download the [Zustand notes project, version 2](/static/risorse/zustand-notes/part6-2.zip) and follow its README.
 
 </div>
 

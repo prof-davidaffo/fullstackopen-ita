@@ -1,0 +1,6 @@
+[
+  { "id": 1, "date": "2022-03-12", "weather": "sunny", "visibility": "great", "comment": "A calm flight with a clear view." },
+  { "id": 2, "date": "2022-05-04", "weather": "rainy", "visibility": "poor", "comment": "Turned back when the rain intensified." },
+  { "id": 3, "date": "2022-07-18", "weather": "windy", "visibility": "good", "comment": "A gusty approach followed by a smooth landing." },
+  { "id": 4, "date": "2022-10-23", "weather": "cloudy", "visibility": "ok", "comment": "Short training flight above the coast." }
+]

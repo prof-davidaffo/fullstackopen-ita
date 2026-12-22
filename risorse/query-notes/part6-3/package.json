@@ -1,0 +1,20 @@
+{
+  "name": "query-notes-3",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "server": "json-server --port 3001 db.json"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "@tanstack/react-query": "^5.64.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11",
+    "json-server": "^1.0.0-beta.3"
+  }
+}

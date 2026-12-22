@@ -817,7 +817,7 @@ Aggiungiamo <i>coverage/</i> a <i>.gitignore</i> per escludere i report dal cont
 coverage/
 ```
 
-Il codice completo dell'applicazione è disponibile nel branch <i>part5-8</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-8).
+Scarica il [progetto Note, versione 8](/static/risorse/note-parte5/part5-8.zip).
 
 </div>
 

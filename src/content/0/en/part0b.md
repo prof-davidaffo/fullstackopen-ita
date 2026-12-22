@@ -566,7 +566,7 @@ var sendToServer = function(note) {
 
 The code determines that the data is to be sent with an HTTP POST request and the data type is to be JSON. The data type is determined with a <i>Content-type</i> header. Then the data is sent as JSON string.
 
-The application code is available at <https://github.com/mluukkai/example_app>.
+The application code is available at <https://github.com/prof-davidaffo/fullstackopen-ita/tree/source/static/exampleapp>.
 It's worth remembering that the application is only meant to demonstrate the concepts of the course. The code follows a poor style of development in some measures, and should not be used as an example when creating your applications. The same is true for the URLs used. The URL <i>new\_note\_spa</i> that new notes are sent to, does not adhere to current best practices.
 
 ### JavaScript-libraries
@@ -674,7 +674,7 @@ If necessary, show operations on the browser or on the server as comments on the
 The diagram does not have to be a sequence diagram. Any sensible way of presenting the events is fine.
 
 All necessary information for doing this, and the next two exercises, can be found in the text of [this part](/en/part0/fundamentals_of_web_apps#forms-and-http-post).
-The idea of these exercises is to read the text once more and to think through what is going on there. Reading the application [code](https://github.com/mluukkai/example_app) is not necessary, but it is of course possible.
+The idea of these exercises is to read the text once more and to think through what is going on there. Reading the application [code](https://github.com/prof-davidaffo/fullstackopen-ita/tree/source/static/exampleapp) is not necessary, but it is of course possible.
 
 You can do the diagrams with any program, but perhaps the easiest and the best way to do diagrams is the [Mermaid](https://github.com/mermaid-js/mermaid#sequence-diagram-docs---live-editor) syntax that is now implemented in [GitHub](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/) Markdown pages!
 

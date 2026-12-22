@@ -517,7 +517,7 @@ useEffect(() => {
 
 La nostra applicazione presenta ancora un problema: quando aggiungiamo nuove note, queste non vengono memorizzate sul server.
 
-Il codice completo dell'applicazione descritta finora si trova su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-4), nel branch <i>part2-4</i>.
+Scarica il [progetto Note, versione 4](/static/risorse/note-parte2/part2-4.zip).
 
 ### L'ambiente di esecuzione durante lo sviluppo
 

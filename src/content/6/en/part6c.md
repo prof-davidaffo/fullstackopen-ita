@@ -48,7 +48,7 @@ const App = () => {
 export default App
 ```
 
-The initial code is on GitHub in this [repository](https://github.com/fullstack-hy2020/query-notes/tree/part6-0), in the branch <i>part6-0</i>.
+Download the [Query notes project, version 0](/static/risorse/query-notes/part6-0.zip) and follow its README.
 
 ### Managing data on the server with the TanStack Query library
 
@@ -175,7 +175,7 @@ const App = () => {
 }
 ```
 
-The current code for the application is in [GitHub](https://github.com/fullstack-hy2020/query-notes/tree/part6-1) in the branch <i>part6-1</i>.
+Download the [Query notes project, version 1](/static/risorse/query-notes/part6-1.zip) and follow its README.
 
 ### Synchronizing data to the server using TanStack Query
 
@@ -348,7 +348,7 @@ const App = () => {
 
 So again, the mutation we created invalidates the notes query so that the updated note is rendered correctly. Using mutations is easy, the function <i>mutate</i> receives a note as a parameter, the importance of which has been changed to the negation of the old value.
 
-The current code for the application is on [GitHub](https://github.com/fullstack-hy2020/query-notes/tree/part6-2) in the branch <i>part6-2</i>.
+Download the [Query notes project, version 2](/static/risorse/query-notes/part6-2.zip) and follow its README.
 
 ### Optimizing the performance
 
@@ -524,7 +524,7 @@ const App = () => {
 }
 ```
 
-The code for the application is in [GitHub](https://github.com/fullstack-hy2020/query-notes/tree/part6-3) in the branch <i>part6-3</i>.
+Download the [Query notes project, version 3](/static/risorse/query-notes/part6-3.zip) and follow its README.
 
 TanStack Query is a versatile library that, based on what we have already seen, simplifies the application. Does TanStack Query make more complex state management solutions such as Zustand unnecessary? No. TanStack Query can partially replace the state of the application in some cases, but as the [documentation](https://tanstack.com/query/latest/docs/react/guides/does-this-replace-client-state) states
 
@@ -1001,7 +1001,7 @@ const Controls = () => {
 
 We are satisfied with the solution. It isolates all state management entirely within the context. The components that use the state have no knowledge of how the state is implemented — thanks to the custom hook, they are not even really aware that the solution is based on the Context API.
 
-The application code is in the GitHub repository [https://github.com/fullstack-hy2020/context-counter](https://github.com/fullstack-hy2020/context-counter).
+Download the [context counter project](/static/risorse/context-counter.zip).
 
 </div>
 

@@ -322,7 +322,7 @@ Nelle applicazioni più piccole la struttura non è così importante. Quando l'a
 
 Per le applicazioni Express non esistono una struttura di directory o una convenzione per i nomi dei file obbligatorie. Ruby on Rails, al contrario, richiede una struttura specifica. Quella attuale segue semplicemente alcune buone pratiche diffuse.
 
-Il codice completo dell'applicazione si trova nel branch <i>part4-1</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-1).
+Scarica il [backend delle note, parte 4, versione 1](/static/risorse/note-backend/part4-1.zip). Il file README descrive configurazione e avvio.
 
 Se cloni il progetto, esegui _npm install_ prima di avviare l'applicazione con _npm run dev_.
 
@@ -714,7 +714,16 @@ describe('total likes', () => {
 })
 ```
 
-Se creare autonomamente una lista di blog da usare come input richiede troppo lavoro, puoi utilizzare quella già pronta disponibile [qui](https://github.com/fullstack-hy2020/misc/blob/master/blogs_for_test.md).
+Puoi usare questa lista come input per i test. Include più articoli dello stesso autore e un articolo senza like, utili anche negli esercizi successivi:
+
+```js
+const blogs = [
+  { title: 'Introduzione a React', author: 'Anna Rossi', url: 'https://example.com/react', likes: 5 },
+  { title: 'Testare un server', author: 'Luca Bianchi', url: 'https://example.com/test', likes: 12 },
+  { title: 'Gestire lo stato', author: 'Anna Rossi', url: 'https://example.com/stato', likes: 3 },
+  { title: 'Le prime API', author: 'Sara Verdi', url: 'https://example.com/api', likes: 0 }
+]
+```
 
 Scrivendo i test incontrerai inevitabilmente qualche problema. Ricorda ciò che abbiamo imparato sul [debugging](/it/part3/salvare_i_dati_in_mongo_db#debugging-delle-applicazioni-node) nella parte 3. Anche durante l'esecuzione dei test puoi stampare informazioni sulla console con _console.log_.
 

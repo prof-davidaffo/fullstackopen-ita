@@ -7,7 +7,7 @@ lang: en
 
 <div class="content">
 
-Let's continue expanding our application by allowing users to add new notes. You can find the code for our current application [here](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-1).
+Download the [notes frontend, part 2, version 1](/static/risorse/note-parte2/part2-1.zip) and follow its README.
 
 ### Saving the notes in the component state
 
@@ -259,7 +259,7 @@ The event handler also resets the value of the controlled input element by calli
 setNewNote('')
 ```
 
-You can find the code for our current application in its entirety in the <i>part2-2</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-2).
+Download the [notes frontend, part 2, version 2](/static/risorse/note-parte2/part2-2.zip) and follow its README.
 
 ### Filtering Displayed Elements
 
@@ -392,7 +392,7 @@ The text of the button depends on the value of the <em>showAll</em> state:
 show {showAll ? 'important' : 'all'}
 ```
 
-You can find the code for our current application in its entirety in the <i>part2-3</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-3).
+Download the [notes frontend, part 2, version 3](/static/risorse/note-parte2/part2-3.zip) and follow its README.
 </div>
 
 <div class="tasks">

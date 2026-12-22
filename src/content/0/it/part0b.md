@@ -537,7 +537,7 @@ var sendToServer = function(note) {
 
 Il codice stabilisce che i dati vengano inviati tramite HTTP POST e che il loro tipo sia JSON. Il tipo è indicato dall'intestazione <i>Content-Type</i>; i dati vengono infine convertiti in una stringa JSON.
 
-Il codice completo dell'applicazione è disponibile su <https://github.com/mluukkai/example_app>. Ricorda che serve soltanto a illustrare i concetti del corso: in diversi punti adotta uno stile scadente e non deve essere preso come modello. Lo stesso vale per gli URL, come <i>new\_note\_spa</i>, che non rispetta le pratiche attuali.
+Il codice dell'applicazione usata in questo corso è disponibile nella [cartella exampleapp del repository](https://github.com/prof-davidaffo/fullstackopen-ita/tree/source/static/exampleapp). È un esempio didattico: gli URL, come <i>new\_note\_spa</i>, non seguono le convenzioni attuali.
 
 ### Librerie JavaScript
 
@@ -658,7 +658,7 @@ sequenceDiagram
 
 Se necessario, rappresenta le operazioni eseguite nel browser o sul server come commenti nel diagramma. Non è obbligatorio usare un diagramma di sequenza: va bene qualsiasi rappresentazione sensata degli eventi.
 
-Tutte le informazioni necessarie per questo esercizio e per i due successivi si trovano nella sezione [Form e HTTP POST](/it/part0/fondamenti_delle_applicazioni_web#form-e-http-post). Lo scopo è rileggere il testo e ragionare su ciò che accade. Non è necessario leggere il [codice dell'applicazione](https://github.com/mluukkai/example_app), anche se naturalmente è possibile farlo.
+Tutte le informazioni necessarie per questo esercizio e per i due successivi si trovano nella sezione [Form e HTTP POST](/it/part0/fondamenti_delle_applicazioni_web#form-e-http-post). Lo scopo è rileggere il testo e ragionare su ciò che accade. Non è necessario leggere il [codice dell'applicazione](https://github.com/prof-davidaffo/fullstackopen-ita/tree/source/static/exampleapp), anche se naturalmente è possibile farlo.
 
 Puoi creare i diagrammi con qualsiasi programma, ma probabilmente il metodo più semplice è usare la sintassi [Mermaid](https://github.com/mermaid-js/mermaid#sequence-diagram-docs---live-editor), supportata direttamente nelle pagine Markdown di [GitHub](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/).
 

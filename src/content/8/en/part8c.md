@@ -814,7 +814,7 @@ The following exercises are quite likely to break your frontend. Do not worry ab
 
 Refactor the library application code into multiple files in the same way as at the beginning of this chapter. Proceed in small steps and keep the application working at all times. You can, for example, use the frontend to verify that all features still work after the refactoring.
 
-Then modify the application so that it stores the data in a database. You can find the <i>mongoose schema</i> for books and authors from [here](https://github.com/fullstack-hy2020/misc/blob/master/library-schema.md).
+Then modify the application so that it stores the data in a database. You can use these [Mongoose models](/static/risorse/library-schema.js) for books and authors.
 
 Let's change the book graphql schema a little
 

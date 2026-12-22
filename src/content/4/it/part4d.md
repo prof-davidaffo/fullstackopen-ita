@@ -261,7 +261,7 @@ e nel REST Client di Visual Studio Code:
 
 ![esempio di token Bearer nel REST Client di VS Code](../../images/4/21new.png)
 
-Il codice corrente è disponibile su [GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-9), nel branch <i>part4-9</i>.
+Scarica il [backend delle note, parte 4, versione 9](/static/risorse/note-backend/part4-9.zip). Il file README descrive configurazione e avvio.
 
 Se l'applicazione ha più interfacce che richiedono identificazione, la validazione del JWT dovrebbe essere separata in un middleware dedicato. Si può anche usare una libreria come [express-jwt](https://www.npmjs.com/package/express-jwt).
 

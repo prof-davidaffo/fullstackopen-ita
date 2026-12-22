@@ -289,7 +289,7 @@ Poi inseriamolo all'interno di <i>Togglable</i>:
 </Togglable>
 ```
 
-Il codice completo dell'applicazione è disponibile nel branch <i>part5-4</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-4).
+Scarica il [progetto Note, versione 4](/static/risorse/note-parte5/part5-4.zip).
 
 ### Lo stato dei form
 
@@ -366,7 +366,7 @@ const App = () => {
 
 Potremmo fare lo stesso con il modulo di login, ma lasciamo la modifica come esercizio facoltativo.
 
-Il codice è disponibile su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-5), nel branch <i>part5-5</i>.
+Scarica il [progetto Note, versione 5](/static/risorse/note-parte5/part5-5.zip).
 
 ### Riferimenti ai componenti con ref
 
@@ -461,7 +461,7 @@ Il meccanismo consente di modificare lo stato, anche se la sintassi è un po' la
 
 I ref hanno anche [altri utilizzi](https://react.dev/learn/manipulating-the-dom-with-refs), oltre all'accesso ai componenti React.
 
-Il codice completo è disponibile nel branch <i>part5-6</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-6).
+Scarica il [progetto Note, versione 6](/static/risorse/note-parte5/part5-6.zip).
 
 ### Una precisazione sui componenti
 
@@ -715,7 +715,7 @@ npm run lint
 
 oppure tramite l'estensione ESLint dell'editor.
 
-Il codice completo è disponibile nel branch <i>part5-7</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-7).
+Scarica il [progetto Note, versione 7](/static/risorse/note-parte5/part5-7.zip).
 
 </div>
 

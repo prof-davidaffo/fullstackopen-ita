@@ -100,7 +100,7 @@ The _config_ module that we have implemented slightly resembles the [node-config
 
 These are the only changes we need to make to our application's code.
 
-You can find the code for our current application in its entirety in the <i>part4-2</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-2).
+Download the [notes backend, part 4, version 2](/static/risorse/note-backend/part4-2.zip) and follow its README.
 
 ### supertest
 
@@ -330,7 +330,7 @@ test('all notes are returned', async () => {
 
 ```
 
-You can find the code for our current application in its entirety in the <i>part4-3</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-3).
+Download the [notes backend, part 4, version 3](/static/risorse/note-backend/part4-3.zip) and follow its README.
 
 ### Running tests one by one
 
@@ -812,7 +812,7 @@ notesRouter.delete('/:id', async (request, response) => {
 })
 ```
 
-You can find the code for our current application in its entirety in the <i>part4-4</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-4).
+Download the [notes backend, part 4, version 4](/static/risorse/note-backend/part4-4.zip) and follow its README.
 
 ### Optimizing the beforeEach function
 
@@ -912,7 +912,7 @@ beforeEach(async () => {
 })
 ```
 
-The code for our application can be found on [GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-5), branch <i>part4-5</i>.
+Download the [notes backend, part 4, version 5](/static/risorse/note-backend/part4-5.zip) and follow its README.
 
 ### A true full stack developer's oath
 
@@ -1108,7 +1108,7 @@ There is still room for improvement, but it is time to move forward.
 
 This way of testing the API, by making HTTP requests and inspecting the database with Mongoose, is by no means the only nor the best way of conducting API-level integration tests for server applications. There is no universal best way of writing tests, as it all depends on the application being tested and available resources.
 
-You can find the code for our current application in its entirety in the <i>part4-6</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-6).
+Download the [notes backend, part 4, version 6](/static/risorse/note-backend/part4-6.zip) and follow its README.
 
 </div>
 

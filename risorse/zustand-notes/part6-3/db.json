@@ -1,0 +1,14 @@
+{
+  "notes": [
+    {
+      "id": "1",
+      "content": "Small changes are easier to test",
+      "important": true
+    },
+    {
+      "id": "2",
+      "content": "Read error messages carefully",
+      "important": false
+    }
+  ]
+}

@@ -624,7 +624,7 @@ It's probably a good idea to integrate the frontend and backend one functionalit
 
 Once we introduce a database into the mix, it is useful to inspect the state persisted in the database, e.g. from the control panel in MongoDB Atlas. Quite often little Node helper programs like the <i>mongo.js</i> program we wrote earlier can be very helpful during development.
 
-You can find the code for our current application in its entirety in the <i>part3-4</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-4).
+Download the [notes backend, part 3, version 4](/static/risorse/note-backend/part3-4.zip) and follow its README.
 
 ### A true full stack developer's oath
 
@@ -935,7 +935,7 @@ Mongoose also provides the method [findByIdAndUpdate](https://mongoosejs.com/doc
 
 After testing the backend directly with Postman or the VS Code REST client, we can verify that it seems to work. The frontend also appears to work with the backend using the database.
 
-You can find the code for our current application in its entirety in the <i>part3-5</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-5).
+Download the [notes backend, part 3, version 5](/static/risorse/note-backend/part3-5.zip) and follow its README.
 
 </div>
 

@@ -668,15 +668,7 @@ console.log(rest)     // prints [3, 4, 5, 6]
 
 Let's make a simplified version of the unicafe exercise from part 1. Let's handle the state management with Redux.
 
-You can take the code from this repository <https://github.com/fullstack-hy2020/unicafe-redux> for the base of your project.
-
-<i>Start by removing the git configuration of the cloned repository, and by installing dependencies</i>
-
-```bash
-cd unicafe-redux   // go to the directory of cloned repository
-rm -rf .git
-npm install
-```
+Download and extract the [Unicafe starter project](/static/risorse/unicafe-redux.zip), open its directory and run `npm install`. The reducer contains an intentionally incomplete implementation and one failing test for the exercise.
 
 #### 6.1: Unicafe Revisited, step 1
 
@@ -1160,7 +1152,7 @@ We could for example return only notes marked as important:
 const importantNotes = useSelector(state => state.filter(note => note.important))  
 ```
 
-The current version of the application can be found on [GitHub](https://github.com/fullstack-hy2020/redux-notes/tree/part6-0), branch <i>part6-0</i>.
+Download the [Redux notes project, version 0](/static/risorse/redux-notes/part6-0.zip) and follow its README.
 
 ### More components
 
@@ -1252,7 +1244,7 @@ export default App
 
 <i>Notes</i>, on the other hand, is a [container](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0) component, as it contains some application logic: it defines what the event handlers of the <i>Note</i> components do and coordinates the configuration of <i>presentational</i> components, that is, the <i>Note</i>s.
 
-The code of the Redux application can be found on [GitHub](https://github.com/fullstack-hy2020/redux-notes/tree/part6-1), on the branch <i>part6-1</i>.
+Download the [Redux notes project, version 1](/static/risorse/redux-notes/part6-1.zip) and follow its README.
 
 </div>
 
@@ -1260,14 +1252,7 @@ The code of the Redux application can be found on [GitHub](https://github.com/fu
 
 ### Exercises 6.3.-6.8.
 
-Let's make a new version of the anecdote voting application from part 1. Take the project from this repository <https://github.com/fullstack-hy2020/redux-anecdotes> as the base of your solution.
-
-If you clone the project into an existing git repository, <i>remove the git configuration of the cloned application:</i>
-
-```bash
-cd redux-anecdotes  // go to the cloned repository
-rm -rf .git
-```
+Let's make a new version of the anecdote voting application from part 1. Download and extract the [starter project](/static/risorse/redux-anecdotes.zip) and open its directory.
 
 The application can be started as usual, but you have to install the dependencies first:
 
@@ -1731,7 +1716,7 @@ const notes = useSelector(({ filter, notes }) => {
 
 There is a slight cosmetic flaw in our application. Even though the filter is set to <i>ALL</i> by default, the associated radio button is not selected. Naturally, this issue can be fixed, but since this is an unpleasant but ultimately harmless bug we will save the fix for later.
 
-The current version of the application can be found on [GitHub](https://github.com/fullstack-hy2020/redux-notes/tree/part6-2), branch <i>part6-2</i>.
+Download the [Redux notes project, version 2](/static/risorse/redux-notes/part6-2.zip) and follow its README.
 
 </div>
 
@@ -2015,7 +2000,7 @@ test('returns new state with action notes/toggleImportanceOf', () => { // highli
 })
 ```
 
-You can find the code for our current application in its entirety in the <i>part6-3</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/redux-notes/tree/part6-3).
+Download the [Redux notes project, version 3](/static/risorse/redux-notes/part6-3.zip) and follow its README.
 
 ### Redux Toolkit and console.log
 
@@ -2486,7 +2471,7 @@ const noteSlice = createSlice({
 
 Changing the importance of notes could be implemented using the same principle, by making an asynchronous method call to the server and then dispatching an appropriate action.
 
-The current state of the code for the application can be found on [GitHub](https://github.com/fullstack-hy2020/redux-notes/tree/part6-4) in the branch <i>part6-4</i>.
+Download the [Redux notes project, version 4](/static/risorse/redux-notes/part6-4.zip) and follow its README.
 
 </div>
 
@@ -2498,7 +2483,7 @@ The current state of the code for the application can be found on [GitHub](https
 
 When the application launches, fetch the anecdotes from the backend implemented using json-server. Use the Fetch API to make the HTTP request.
 
-As the initial backend data, you can use, e.g. [this](https://github.com/fullstack-hy2020/misc/blob/master/anecdotes.json).
+As the initial backend data, you can use, e.g. [this](/static/risorse/anecdotes.json).
 
 #### 6.15 Anecdotes and the Backend, step 2
 
@@ -2703,7 +2688,7 @@ const NoteForm = () => {
 }
 ```
 
-The current state of the code for the application can be found on [GitHub](https://github.com/fullstack-hy2020/redux-notes/tree/part6-5) in the branch <i>part6-5</i>.
+Download the [Redux notes project, version 5](/static/risorse/redux-notes/part6-5.zip) and follow its README.
 
 Redux Toolkit offers a multitude of tools to simplify asynchronous state management. Suitable tools for this use case are for example the [createAsyncThunk](https://redux-toolkit.js.org/api/createAsyncThunk) function and the [RTK Query](https://redux-toolkit.js.org/rtk-query/overview) API.
 

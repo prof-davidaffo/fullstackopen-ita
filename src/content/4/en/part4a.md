@@ -324,7 +324,7 @@ For smaller applications, the structure does not matter that much. Once the appl
 
 There is no strict directory structure or file naming convention that is required for Express applications. In contrast, Ruby on Rails does require a specific structure. Our current structure simply follows some of the best practices that you can come across on the internet.
 
-You can find the code for our current application in its entirety in the <i>part4-1</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-1).
+Download the [notes backend, part 4, version 1](/static/risorse/note-backend/part4-1.zip) and follow its README.
 
 If you clone the project for yourself, run the _npm install_ command before starting the application with _npm run dev_.
 
@@ -719,7 +719,15 @@ describe('total likes', () => {
 })
 ```
 
-If defining your own test input list of blogs is too much work, you can use the ready-made list [here](https://github.com/fullstack-hy2020/misc/blob/master/blogs_for_test.md).
+You can use the following input for tests:
+
+```js
+const blogs = [
+  { title: "React", author: "Ada", url: "https://example.com/react", likes: 5 },
+  { title: "Testing", author: "Luca", url: "https://example.com/test", likes: 12 },
+  { title: "State", author: "Ada", url: "https://example.com/state", likes: 0 }
+]
+```
 
 You are bound to run into problems while writing tests. Remember the things that we learned about [debugging](/en/part3/saving_data_to_mongo_db#debugging-node-applications) in part 3. You can print things to the console with _console.log_ even during test execution.
 

@@ -88,7 +88,7 @@ const App = () => {
 export default App
 ```
 
-The current application code can be found on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-1), in the branch <i>part5-1</i>. If you clone the repo, don't forget to run _npm install_ before attempting to run the frontend.
+Download the [notes frontend, part 5, version 1](/static/risorse/note-parte5/part5-1.zip) and follow its README.
 
 The frontend will not display any notes if it's not connected to the backend. You can start the backend with _npm run dev_ in its folder from Part 4. This will run the backend on port 3001. While that is active, in a separate terminal window you can start the frontend with _npm run dev_, and now you can see the notes that are saved in your MongoDB database from Part 4.
 
@@ -289,7 +289,7 @@ The solution isn't perfect, but we'll leave it like this for now.
 
 Our main component <i>App</i> is at the moment way too large. The changes we did now are a clear sign that the forms should be refactored into their own components. However, we will leave that for an optional exercise.
 
-The current application code can be found on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-2), in the branch <i>part5-2</i>.
+Download the [notes frontend, part 5, version 2](/static/risorse/note-parte5/part5-2.zip) and follow its README.
 
 ### Note on Using the Label Element
 
@@ -523,7 +523,7 @@ or with the command which empties <i>localstorage</i> completely:
 window.localStorage.clear()
 ```
 
-The current application code can be found on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-3), in the branch <i>part5-3</i>.
+Download the [notes frontend, part 5, version 3](/static/risorse/note-parte5/part5-3.zip) and follow its README.
 
 </div>
 
@@ -531,7 +531,7 @@ The current application code can be found on [GitHub](https://github.com/fullsta
 
 ### Exercises 5.1.-5.4.
 
-We will now create a frontend for the blog list backend we created in the last part. You can use [this application](https://github.com/fullstack-hy2020/bloglist-frontend) from GitHub as the base of your solution. You need to connect your backend with a proxy as shown in [part 3](/en/part3/deploying_app_to_internet#proxy).
+We will now create a frontend for the blog list backend we created in the last part. You can use [this starter project](/static/risorse/bloglist-frontend.zip) as the base of your solution. You need to connect your backend with a proxy as shown in [part 3](/en/part3/deploying_app_to_internet#proxy).
 
 The first few exercises revise everything we have learned about React so far. They can be challenging, especially if your backend is incomplete.
 It might be best to use the backend that we marked as the answer for part 4.
@@ -542,20 +542,7 @@ While doing the exercises, remember all of the debugging methods we have talked 
 
 #### 5.1: Blog List Frontend, step 1
 
-Clone the application from [GitHub](https://github.com/fullstack-hy2020/bloglist-frontend) with the command:
-
-```bash
-git clone https://github.com/fullstack-hy2020/bloglist-frontend
-```
-
-<i>Remove the git configuration of the cloned application</i>
-
-```bash
-cd bloglist-frontend   // go to cloned repository
-rm -rf .git
-```
-
-The application is started the usual way, but you have to install its dependencies first:
+Download and extract the [starter project](/static/risorse/bloglist-frontend.zip), then open a terminal in its `bloglist-frontend` directory. The Vite proxy forwards `/api` to port 3003; change it in `vite.config.js` if necessary. Install the dependencies and start the application:
 
 ```bash
 npm install

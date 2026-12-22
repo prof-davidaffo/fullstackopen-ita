@@ -13,7 +13,7 @@ During the course, we have only used React components having been defined as Jav
 
 It is beneficial to at least be familiar with Class Components to some extent since the world contains a lot of old React code, which will probably never be completely rewritten using the updated syntax.
 
-Let's get to know the main features of Class Components by producing yet another very familiar anecdote application. We store the anecdotes in the file <i>db.json</i> using <i>json-server</i>. The contents of the file are taken from [here](https://github.com/fullstack-hy/misc/blob/master/anecdotes.json).
+Let's get to know the main features of Class Components by producing yet another very familiar anecdote application. We store the anecdotes in the file <i>db.json</i> using <i>json-server</i>. The contents of the file are taken from [here](/static/risorse/anecdotes.json).
 
 The initial version of the Class Component looks like this
 
@@ -260,7 +260,7 @@ During the course, we have created the frontend and backend into separate reposi
 
 Sometimes the entire application is put into a single repository. A common and clean way to do this with a modern stack is to keep the Vite frontend in a <i>client</i> directory and the Express backend in a <i>server</i> directory, each with their own <i>package.json</i>. The root of the repository gets a third <i>package.json</i> that acts as a convenience wrapper with scripts to run both together.
 
-A minimal layout of such a [repository](https://github.com/fullstack-hy2020/monorepo) looks like this:
+Download this [minimal example](/static/risorse/monorepo.zip). Its layout looks like this:
 
 ```
 app/

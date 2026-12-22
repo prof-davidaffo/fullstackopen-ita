@@ -7,7 +7,7 @@ lang: it
 
 <div class="content">
 
-Continuiamo ad ampliare la nostra applicazione permettendo agli utenti di aggiungere nuove note. Il codice della versione attuale dell'applicazione è disponibile [qui](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-1).
+Continuiamo ad ampliare la nostra applicazione permettendo agli utenti di aggiungere nuove note. Il codice della versione attuale dell'applicazione è disponibile [nel progetto Note, versione 1](/static/risorse/note-parte2/part2-1.zip).
 
 ### Salvare le note nello stato del componente
 
@@ -259,7 +259,7 @@ Il gestore di eventi azzera inoltre il valore dell'input controllato chiamando l
 setNewNote('')
 ```
 
-Il codice completo della versione attuale dell'applicazione si trova nel branch <i>part2-2</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-2).
+Scarica il [progetto Note, versione 2](/static/risorse/note-parte2/part2-2.zip).
 
 ### Filtrare gli elementi visualizzati
 
@@ -392,7 +392,7 @@ Il testo del pulsante dipende dal valore dello stato <em>showAll</em>:
 show {showAll ? 'important' : 'all'}
 ```
 
-Il codice completo della versione attuale dell'applicazione si trova nel branch <i>part2-3</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-3).
+Scarica il [progetto Note, versione 3](/static/risorse/note-parte2/part2-3.zip).
 </div>
 
 <div class="tasks">

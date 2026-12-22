@@ -590,14 +590,7 @@ The internet is starting to fill up with more and more helpful material related 
 
 ### Exercises 7.1.-7.6.
 
-Let's once again return to working with anecdotes. Use the app found in the repository https://github.com/fullstack-hy2020/routed-anecdotes as the starting point for the exercises.
-
-If you clone the project into an existing git repository, remember to delete the git configuration of the cloned application:
-
-```bash
-cd routed-anecdotes   // go first to directory of the cloned repository
-rm -rf .git
-```
+Let's once again return to working with anecdotes. Download and extract the [starter project](/static/risorse/routed-anecdotes.zip), and open a terminal in its `routed-anecdotes` directory.
 
 The application starts the usual way, but first, you need to install its dependencies:
 

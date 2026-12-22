@@ -459,13 +459,7 @@ The period - <i>.</i> - in the beginning refers to the current directory, so the
 
 Modules have plenty of other uses other than enabling component declarations to be separated into their own files. We will get back to them later in this course.
 
-The current code of the application can be found on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-1).
-
-Note that the <i>main</i> branch of the repository contains the code for a later version of the application. The current code is in the branch [part2-1](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-1):
-
-![GitHub branch screenshot](../../images/2/2e.png)
-
-If you clone the project, run the command _npm install_ before starting the application with _npm run dev_.
+Download the [notes project, version 1](/static/risorse/note-parte2/part2-1.zip), extract it, run _npm install_, and start it with _npm run dev_.
 
 ### When the Application Breaks
 

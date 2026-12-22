@@ -422,7 +422,7 @@ The list looks like this:
 
 ![browser api/users shows JSON data with notes array](../../images/4/9.png)
 
-You can find the code for our current application in its entirety in the <i>part4-7</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-7).
+Download the [notes backend, part 4, version 7](/static/risorse/note-backend/part4-7.zip) and follow its README.
 
 ### Creating a new note
 
@@ -567,6 +567,6 @@ const noteSchema = new mongoose.Schema({
 })
 ```
 
-You can find the code for our current application in its entirety in the <i>part4-8</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-8).
+Download the [notes backend, part 4, version 8](/static/risorse/note-backend/part4-8.zip) and follow its README.
 
 </div>

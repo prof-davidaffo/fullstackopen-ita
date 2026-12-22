@@ -1,0 +1,5 @@
+{
+  "name": "monorepo-server", "private": true,
+  "scripts": { "dev": "node --watch index.js", "start": "NODE_ENV=production node index.js" },
+  "dependencies": { "express": "^4.21.2" }
+}

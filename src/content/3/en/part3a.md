@@ -712,7 +712,7 @@ If the data saved in the _body_ variable has the <i>important</i> property and i
 
 > To be exact, when the <i>important</i> property is <i>false</i>, then the <em>body.important || false</em> expression will in fact return the <i>false</i> from the right-hand side. If the property has any truthy value, that value itself will be returned.
 
-You can find the code for our current application in its entirety in the <i>part3-1</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-1).
+Download the [notes backend, part 3, version 1](/static/risorse/note-backend/part3-1.zip) and follow its README.
 
 ![GitHub screenshot of branch 3-1](../../images/3/21.png)
 
@@ -905,7 +905,7 @@ const unknownEndpoint = (request, response) => {
 app.use(unknownEndpoint)
 ```
 
-You can find the code for our current application in its entirety in the <i>part3-2</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-2).
+Download the [notes backend, part 3, version 2](/static/risorse/note-backend/part3-2.zip) and follow its README.
 
 </div>
 

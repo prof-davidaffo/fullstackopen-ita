@@ -180,7 +180,7 @@ A particularly important command is _fly logs_. This command can be used to view
 flyctl ping -o personal
 ```
 
-your computer can not for some reason connect to Fly.io. If this happens to you, [this](https://github.com/fullstack-hy2020/misc/blob/master/fly_io_problem.md) describes one possible way to proceed.
+Check the network connection and whether a VPN or firewall blocks Fly.io. In WSL, also try the command on the host system to isolate the problem.
 
 If the output of the below command looks like this:
 
@@ -488,7 +488,7 @@ npm remove cors
 
 We have now successfully deployed the entire application to the internet. There are many other ways to implement deployments. For example, deploying the frontend code as its own application may be sensible in some situations, as it can facilitate the implementation of an automated [deployment pipeline](https://martinfowler.com/bliki/DeploymentPipeline.html). A deployment pipeline refers to an automated and controlled way to move code from the developer's machine through various tests and quality control stages to the production environment. This topic is covered in [part 11](/en/part11) of the course.
 
-The current backend code can be found on [Github](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-3), in the branch <i>part3-3</i>. The changes in frontend code are in <i>part3-1</i> branch of the [frontend repository](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part3-1).
+Download the [notes backend, version 3](/static/risorse/note-backend/part3-3.zip) and the [frontend configured with a proxy](/static/risorse/note-parte3/part3-1.zip).
 
 </div>
 

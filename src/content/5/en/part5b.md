@@ -289,7 +289,7 @@ Next let's define the form component inside of a <i>Togglable</i> component:
 </Togglable>
 ```
 
-You can find the code for our current application in its entirety in the <i>part5-4</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-4).
+Download the [notes frontend, part 5, version 4](/static/risorse/note-parte5/part5-4.zip) and follow its README.
 
 ### State of the forms
 
@@ -370,7 +370,7 @@ const App = () => {
 
 We could do the same for the log in form, but we'll leave that for an optional exercise.
 
-The application code can be found on [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-5), branch <i>part5-5</i>.
+Download the [notes frontend, part 5, version 5](/static/risorse/note-parte5/part5-5.zip) and follow its README.
 
 ### References to components with ref
 
@@ -465,7 +465,7 @@ This trick works for changing the state of a component, but it looks a bit unple
 
 There are also [other use cases](https://react.dev/learn/manipulating-the-dom-with-refs) for refs than accessing React components.
 
-You can find the code for our current application in its entirety in the <i>part5-6</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-6).
+Download the [notes frontend, part 5, version 6](/static/risorse/note-parte5/part5-6.zip) and follow its README.
 
 ### One point about components
 
@@ -721,7 +721,7 @@ npm run lint
 
 or using the editor's Eslint plugin.
 
-You can find the code for our current application in its entirety in the <i>part5-7</i> branch of [this GitHub repository](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-7).
+Download the [notes frontend, part 5, version 7](/static/risorse/note-parte5/part5-7.zip) and follow its README.
 
 </div>
 

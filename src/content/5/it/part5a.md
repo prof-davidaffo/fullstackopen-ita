@@ -88,7 +88,7 @@ const App = () => {
 export default App
 ```
 
-Il codice corrente è disponibile su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-1), nel branch <i>part5-1</i>. Se cloni il repository, esegui _npm install_ prima di avviare il frontend.
+Scarica il [progetto Note, versione 1](/static/risorse/note-parte5/part5-1.zip). Estrai l'archivio ed esegui _npm install_ prima di avviare il frontend.
 
 Senza connessione al backend il frontend non mostra alcuna nota. Avvia il backend della Parte 4 con _npm run dev_: sarà disponibile sulla porta 3001. Lascialo attivo e, in un altro terminale, avvia il frontend con _npm run dev_. Vedrai così le note salvate nel database MongoDB.
 
@@ -288,7 +288,7 @@ La soluzione non è perfetta, ma per ora la lasciamo così.
 
 Il componente <i>App</i> è ormai troppo grande: i form andrebbero estratti in componenti dedicati. Lo faremo in un esercizio facoltativo.
 
-Il codice corrente è disponibile su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-2), nel branch <i>part5-2</i>.
+Scarica il [progetto Note, versione 2](/static/risorse/note-parte5/part5-2.zip).
 
 ### Nota sull'elemento label
 
@@ -521,7 +521,7 @@ oppure svuotare completamente il <i>local storage</i> con:
 window.localStorage.clear()
 ```
 
-Il codice corrente è disponibile su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-3), nel branch <i>part5-3</i>.
+Scarica il [progetto Note, versione 3](/static/risorse/note-parte5/part5-3.zip).
 
 </div>
 
@@ -529,7 +529,7 @@ Il codice corrente è disponibile su [GitHub](https://github.com/fullstack-hy202
 
 ### Esercizi 5.1-5.4
 
-Creiamo un frontend per il backend Bloglist della parte precedente. Puoi usare come base [questa applicazione](https://github.com/fullstack-hy2020/bloglist-frontend). Collega il backend tramite un proxy come mostrato nella [parte 3](/it/part3/pubblicare_lapplicazione_su_internet#proxy).
+Creiamo un frontend per il backend Bloglist della parte precedente. Puoi usare come base [questa applicazione iniziale](/static/risorse/bloglist-frontend.zip). Collega il backend tramite un proxy come mostrato nella [parte 3](/it/part3/pubblicare_lapplicazione_su_internet#proxy).
 
 Puoi creare un commit dopo ogni esercizio, ma non è obbligatorio.
 
@@ -541,18 +541,7 @@ Durante gli esercizi usa le tecniche di debugging già viste, in particolare con
 
 #### 5.1: Frontend della lista di blog, passo 1
 
-Clona l'applicazione da [GitHub](https://github.com/fullstack-hy2020/bloglist-frontend):
-
-```bash
-git clone https://github.com/fullstack-hy2020/bloglist-frontend
-```
-
-<i>Rimuovi la configurazione Git dell'applicazione clonata</i>
-
-```bash
-cd bloglist-frontend   // go to cloned repository
-rm -rf .git
-```
+Scarica il [progetto iniziale](/static/risorse/bloglist-frontend.zip), estrai l'archivio e apri un terminale nella cartella `bloglist-frontend`. Il progetto include un proxy verso il backend sulla porta 3003; se necessario, modifica la porta in `vite.config.js`.
 
 Installa le dipendenze e avvia l'applicazione nel modo consueto:
 

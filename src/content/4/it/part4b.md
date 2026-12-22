@@ -100,7 +100,7 @@ Il modulo _config_ appena realizzato ricorda in parte il pacchetto [node-config]
 
 Queste sono le sole modifiche necessarie al codice dell'applicazione.
 
-Il codice completo dell'applicazione si trova nel branch <i>part4-2</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-2).
+Scarica il [backend delle note, parte 4, versione 2](/static/risorse/note-backend/part4-2.zip). Il file README descrive configurazione e avvio.
 
 ### supertest
 
@@ -330,7 +330,7 @@ test('all notes are returned', async () => {
 
 ```
 
-Il codice completo si trova nel branch <i>part4-3</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-3).
+Scarica il [backend delle note, parte 4, versione 3](/static/risorse/note-backend/part4-3.zip). Il file README descrive configurazione e avvio.
 
 ### Eseguire i test uno alla volta
 
@@ -812,7 +812,7 @@ notesRouter.delete('/:id', async (request, response) => {
 })
 ```
 
-Il codice completo è nel branch <i>part4-4</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-4).
+Scarica il [backend delle note, parte 4, versione 4](/static/risorse/note-backend/part4-4.zip). Il file README descrive configurazione e avvio.
 
 ### Ottimizzare la funzione beforeEach
 
@@ -912,7 +912,7 @@ beforeEach(async () => {
 })
 ```
 
-Il codice dell'applicazione è disponibile su [GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-5), nel branch <i>part4-5</i>.
+Scarica il [backend delle note, parte 4, versione 5](/static/risorse/note-backend/part4-5.zip). Il file README descrive configurazione e avvio.
 
 ### Il giuramento dello sviluppatore full stack
 
@@ -1108,7 +1108,7 @@ Rimane spazio per altri miglioramenti, ma è il momento di proseguire.
 
 Testare l'API inviando richieste HTTP e ispezionando il database con Mongoose non è né l'unico né necessariamente il miglior modo di realizzare test di integrazione a livello API. Non esiste una soluzione universalmente migliore: dipende dall'applicazione e dalle risorse disponibili.
 
-Il codice completo è disponibile nel branch <i>part4-6</i> di [questo repository GitHub](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part4-6).
+Scarica il [backend delle note, parte 4, versione 6](/static/risorse/note-backend/part4-6.zip). Il file README descrive configurazione e avvio.
 
 </div>
 

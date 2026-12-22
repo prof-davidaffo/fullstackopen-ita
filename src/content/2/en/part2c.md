@@ -517,7 +517,7 @@ useEffect(() => {
 
 We still have a problem with our application. When adding new notes, they are not stored on the server.
 
-The code for the application, as described so far, can be found in full on [github](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-4), on branch <i>part2-4</i>.
+Download the [notes frontend, part 2, version 4](/static/risorse/note-parte2/part2-4.zip) and follow its README.
 
 ### The development runtime environment
 

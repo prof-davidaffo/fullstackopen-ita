@@ -1,0 +1,10 @@
+const { test, after } = require('node:test')
+const assert = require('node:assert/strict')
+const mongoose = require('mongoose')
+const request = require('supertest')
+const app = require('../app')
+test('le note sono restituite come JSON', async () => {
+  const response = await request(app).get('/api/notes').expect(200).expect('Content-Type', /json/)
+  assert.ok(Array.isArray(response.body))
+})
+after(async () => { await mongoose.connection.close() })

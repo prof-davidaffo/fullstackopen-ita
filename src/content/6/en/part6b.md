@@ -222,7 +222,7 @@ The solution is elegant!
 >
 > The solution works, but it is slightly harder to understand. In the course material we use the earlier-presented version with two separate <i>useNoteStore</i> calls.
 
-The current code of the application is available in its entirety on [GitHub](https://github.com/fullstack-hy2020/zustand-notes/tree/part6-3), in the branch <i>part6-3</i>.
+Download the [Zustand notes project, version 3](/static/risorse/zustand-notes/part6-3.zip) and follow its README.
 
 </div>
 
@@ -542,7 +542,7 @@ export default NoteForm
 
 When a new note is created in the backend by calling the function <i>createNew()</i>, we get back an object describing the note, for which the backend has generated an <i>id</i>.
 
-The current code of the application is available in its entirety on [GitHub](https://github.com/fullstack-hy2020/zustand-notes/tree/part6-4), in the branch <i>part6-4</i>.
+Download the [Zustand notes project, version 4](/static/risorse/zustand-notes/part6-4.zip) and follow its README.
 
 ### Async actions
 
@@ -702,7 +702,7 @@ const useNoteStore = create((set, get) => ({ // highlight-line
 
 The function <i>get</i> returns the current state of the store. For example, the call <i>get().notes</i> gives the store's current notes. The function <i>get</i> is functionally equivalent to calling <i>useNoteStore.getState()</i>, but is the most idiomatic way to refer to the store's state from within the store's own functions.
 
-The code of the application is on [GitHub](https://github.com/fullstack-hy2020/zustand-notes/tree/part6-5) in the branch <i>part6-5</i>.
+Download the [Zustand notes project, version 5](/static/risorse/zustand-notes/part6-5.zip) and follow its README.
 
 </div>
 
@@ -714,7 +714,7 @@ The code of the application is on [GitHub](https://github.com/fullstack-hy2020/z
 
 Fetch the anecdotes from the JSON Server backend when the application starts. Use the Fetch API to make the HTTP request.
 
-You can find the initial content for the backend e.g. [here](https://github.com/fullstack-hy2020/misc/blob/master/anecdotes.json).
+You can find the initial content for the backend e.g. [here](/static/risorse/anecdotes.json).
 
 #### 6.8 anecdotes, step7
 
@@ -1056,7 +1056,7 @@ As we can see, to access the hook itself we still need to take the <i>current</i
 
 Testing via hooks uses React Testing Library and renders the hooks in a real React context using jsdom. This approach is considerably slower than tests that use the store directly, so if the hooks do not contain complex logic, it may be sufficient to run the tests using the store directly.
 
-The code containing the Zustand counter tests is available on [GitHub](https://github.com/fullstack-hy2020/zustand-counter).
+Download the [Zustand counter and tests](/static/risorse/zustand-counter.zip).
 
 ### Testing the notes store
 
@@ -1298,7 +1298,7 @@ describe('useNotes filtering', () => {
 
 The state is initialized with two notes, one of which is important and the other is not. The three test cases verify that <i>useNotes</i> returns the correct notes for all filter values.
 
-The application's final code is on [GitHub](https://github.com/fullstack-hy2020/zustand-notes/tree/part6-6) in the branch <i>part6-6</i>.
+Download the [Zustand notes project, version 6](/static/risorse/zustand-notes/part6-6.zip) and follow its README.
 
 </div>
 

@@ -557,7 +557,7 @@ Solo dopo verificate il frontend. Testare esclusivamente attraverso l'interfacci
 
 Controllate anche lo stato persistente dal pannello Atlas. Piccoli programmi come <i>mongo.js</i> sono spesso utili durante lo sviluppo.
 
-Il codice completo è nel branch <i>part3-4</i> di [questo repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-4).
+Scarica il [backend delle note, parte 3, versione 4](/static/risorse/note-backend/part3-4.zip). Il file README descrive configurazione e avvio.
 
 ### Il vero giuramento dello sviluppatore full stack
 
@@ -823,7 +823,7 @@ In genere è preferibile evitarlo perché riduce la leggibilità, ma qui garanti
 
 Mongoose offre anche [findByIdAndUpdate](https://mongoosejs.com/docs/api/model.html#Model.findByIdAndUpdate()), ma _save()_ applica in modo più completo le validazioni che introdurremo e la documentazione Mongoose lo consiglia per aggiornare i documenti.
 
-Dopo aver provato il backend con Postman o REST Client, verificate anche il frontend. Il codice completo è nel branch <i>part3-5</i> di [questo repository](https://github.com/fullstack-hy2020/part3-notes-backend/tree/part3-5).
+Scarica il [backend delle note, parte 3, versione 5](/static/risorse/note-backend/part3-5.zip). Il file README descrive configurazione e avvio.
 
 </div>
 

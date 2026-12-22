@@ -224,7 +224,7 @@ Come spiega la [documentazione](https://reactrouter.com/en/main/router-component
 
 L'[API History di HTML5](https://css-tricks.com/using-the-html5-history-api/) permette quindi di usare l'indirizzo del browser per il routing interno dell'applicazione. Durante questa navigazione l'URL cambia, ma il contenuto della pagina viene aggiornato tramite JavaScript senza caricare un nuovo documento dal server. I pulsanti Indietro e Avanti e il salvataggio nei preferiti si comportano come nei siti tradizionali.
 
-Il codice completo dell'applicazione a questo punto è disponibile su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-10), nel branch <i>part5-10</i>.
+Scarica il [progetto Note, versione 10](/static/risorse/note-parte5/part5-10.zip).
 
 ### Rotte parametrizzate
 
@@ -583,7 +583,7 @@ const Note = ({ note, toggleImportanceOf, deleteNote }) => {
 
 L'applicazione ha ancora un limite: tutta la logica di login si trova nella pagina dell'elenco delle note. Per ora la lasciamo in questo stato parzialmente incompleto.
 
-Il codice completo è disponibile su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-11), nel branch <i>part5-11</i>.
+Scarica il [progetto Note, versione 11](/static/risorse/note-parte5/part5-11.zip).
 
 </div>
 
@@ -949,7 +949,7 @@ Ora siamo soddisfatti:
 
 ![Barra di navigazione con evidenziazione al passaggio del mouse](../../images/5/u17.png)
 
-Il codice completo è disponibile su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part5-12), nel branch <i>part5-12</i>.
+Scarica il [progetto Note, versione 12](/static/risorse/note-parte5/part5-12.zip).
 
 ### Styled Components
 

@@ -351,7 +351,7 @@ Il numero di crediti dipende dalle ore di lavoro svolte. Un credito corrisponde 
 
 È possibile completare il progetto in coppia o in gruppo.
 
-Consulta le [informazioni sul progetto](https://github.com/fullstack-hy2020/misc/blob/master/project.md).
+Per il percorso e i materiali di questa edizione consulta il [repository del corso](https://github.com/prof-davidaffo/fullstackopen-ita).
 
 ### Colloquio garantito
 
@@ -377,7 +377,7 @@ Il gestore di pacchetti di Node [npm](https://www.npmjs.com/get-npm) viene insta
 
 ### Refusi nel materiale
 
-Se trovi un refuso nel materiale, un passaggio poco chiaro o un errore grammaticale, invia una *pull request* al materiale del corso nel [repository](https://github.com/fullstack-hy2020/fullstack-hy2020.github.io). Per esempio, il sorgente Markdown di questa pagina è disponibile nel repository all'indirizzo <https://github.com/fullstack-hy2020/fullstack-hy2020.github.io/edit/source/src/content/0/it/part0a.md>.
+Se trovi un refuso nel materiale, un passaggio poco chiaro o un errore grammaticale, invia una *pull request* al [repository del corso](https://github.com/prof-davidaffo/fullstackopen-ita). Puoi modificare anche il [sorgente di questa pagina](https://github.com/prof-davidaffo/fullstackopen-ita/edit/source/src/content/0/it/part0a.md).
 
 In fondo a ogni parte del materiale è presente un link per <em>proporre modifiche al materiale</em>. Facendo clic sul link puoi modificare il codice sorgente della pagina.
 

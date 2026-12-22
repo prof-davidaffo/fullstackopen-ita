@@ -355,7 +355,7 @@ He wants to be able to save <i>diary entries</i>, which contain:
 - Free text detailing the experience
 
 We have obtained some sample data, which we will use as a base to build on.
-The data is saved in JSON format and can be found [here](https://github.com/fullstack-hy2020/misc/blob/master/diaryentries.json).
+The data is saved in JSON format and can be found [here](/static/risorse/diaryentries.json).
 
 The data looks like the following:
 
@@ -430,7 +430,7 @@ app.listen(PORT, () => {
 
 And now, if we make an HTTP GET request to <http://localhost:3000/api/diaries>, we should see the message: <i>Fetching all diaries!</i>
 
-Next, we need to start serving the seed data (found [here](https://github.com/fullstack-hy2020/misc/blob/master/diaryentries.json)) from the app. We will fetch the data and save it to *data/entries.json*.
+Next, we need to start serving the seed data (found [here](/static/risorse/diaryentries.json)) from the app. We will fetch the data and save it to *data/entries.json*.
 
 We won't be writing the code for the actual data manipulations in the router. We will create a <i>service</i> that takes care of the data manipulation instead. It is quite a common practice to separate the "business logic" from the router code into modules, which are quite often called <i>services</i>. The name service originates from [Domain-driven design](https://en.wikipedia.org/wiki/Domain-driven_design) and was made popular by the [Spring](https://spring.io/) framework.
 
@@ -861,7 +861,7 @@ Simillarly the request parameter has the type _Request_ that is also a generic t
 
 ### Exercises 9.10-9.11
 
-Similarly to Ilari's flight service, we do not use a real database in our app but instead use hardcoded data that is in the files [diagnoses.ts](https://github.com/fullstack-hy2020/misc/blob/master/diagnoses.ts) and [patients.ts](https://github.com/fullstack-hy2020/misc/blob/master/patients.ts). Get the files and store those in a directory called *data* in your project. All data modification can be done in runtime memory, so during this part, it is *not necessary to write to a file*.
+Similarly to Ilari's flight service, we do not use a real database in our app but instead use hardcoded data that is in the files [diagnoses.ts](/static/risorse/diagnoses.ts) and [patients.ts](/static/risorse/patients.ts). Get the files and store those in a directory called *data* in your project. All data modification can be done in runtime memory, so during this part, it is *not necessary to write to a file*.
 
 #### 9.10: Patientor backend, step3
 

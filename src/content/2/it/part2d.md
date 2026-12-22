@@ -104,7 +104,7 @@ Non appena i dati restituiti dal server influenzano l'applicazione, dobbiamo aff
 
 Possiamo così verificare che il server abbia ricevuto tutti i dati inviati. Nella parte successiva implementeremo il nostro backend e vedremo strumenti come [Postman](https://www.postman.com/downloads/); per ora è sufficiente osservare json-server dal browser.
 
-Il codice attuale dell'applicazione è disponibile nel branch <i>part2-5</i> su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-5).
+Scarica il [progetto Note, versione 5](/static/risorse/note-parte2/part2-5.zip).
 
 ### Modificare l'importanza delle note
 
@@ -662,7 +662,7 @@ notes.filter(n => n.id !== id)
 
 Nelle applicazioni React più serie, <em>alert</em> probabilmente non è la soluzione migliore. Impareremo presto un sistema più avanzato per mostrare messaggi e notifiche, ma un metodo semplice e collaudato può essere un buon punto di partenza.
 
-Il codice attuale si trova nel branch <i>part2-6</i> su [GitHub](https://github.com/fullstack-hy2020/part2-notes-frontend/tree/part2-6).
+Scarica il [progetto Note, versione 6](/static/risorse/note-parte2/part2-6.zip).
 
 ### Il giuramento dello sviluppatore full stack
 
